@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: cloud-links-dpb-22
+    env: static
+    staticPublishPath: .
+    buildCommand: ""
+    pullRequestPreviewsEnabled: false
